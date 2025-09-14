@@ -6,6 +6,7 @@ __pycache__/
 *.pyc
 
 # Virtuelle Umgebungen
+.venv/
 venv/
 env/
 ENV/

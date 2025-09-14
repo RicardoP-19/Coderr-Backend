@@ -8,6 +8,10 @@ from .serializers import RegistrationSerializer
 User = get_user_model()
 
 class RegistrationView(APIView):
+    """
+    API endpoint for user registration.
+    Allows any client to create a new user account.
+    """
     permission_classes = [permissions.AllowAny]
 
     def post(self, request):
@@ -25,6 +29,10 @@ class RegistrationView(APIView):
         return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
 
 class LoginView(APIView):
+    """
+    API-Endpunkt für die Benutzeranmeldung.
+    Authentifiziert einen bestehenden Benutzer und gibt ein Token zurück.
+    """
     permission_classes = [permissions.AllowAny]
 
     def post(self, request):
